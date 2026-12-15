@@ -1,0 +1,46 @@
+{
+  "configured": false,
+  "auto_exit_with_potplayer": false,
+  "server_host": "127.0.0.1",
+  "server_port": 18960,
+  "translate": {
+    "provider": "openai",
+    "deeplx_urls": [
+      "http://127.0.0.1:62155/translate"
+    ],
+    "deeplx_token": "",
+    "timeout": 12.0,
+    "cache_enabled": true,
+    "openai_base_url": "https://index-translate.bilibili.com/v1",
+    "openai_api_key": "",
+    "openai_model": "Index-Translate-9B",
+    "screenshot_model": "Index-Translate-9B",
+    "screenshot_hotkey": "Alt+Q",
+    "screenshot_repeat_hotkey": "Alt+W"
+  },
+  "search": {
+    "enabled_sources": [
+      "xunlei",
+      "subtitlecat",
+      "assrt",
+      "subdl",
+      "opensubtitles",
+      "subhd"
+    ],
+    "assrt_token": "",
+    "subdl_api_key": "",
+    "opensubtitles_api_key": "",
+    "preferred_langs": [
+      "zh-CN",
+      "zh-TW",
+      "zh",
+      "en"
+    ],
+    "download_dir": "",
+    "potplayer_dir": "C:\\Program Files\\DAUM\\PotPlayer"
+  },
+  "library": {
+    "video_dirs": [],
+    "quick_search_hotkey": "Ctrl+Alt+F"
+  }
+}

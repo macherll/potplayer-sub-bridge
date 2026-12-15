@@ -1,0 +1,19 @@
+# Personal configuration, API keys & tokens
+config.json
+
+# Local caches, indexes & history
+translation_cache.db
+video_index.json
+video_history.json
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local archives / builds
+*.zip
+dist/
+build/
